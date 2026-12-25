@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "90911908588",
+    "project_id": "servisku-54d37",
+    "storage_bucket": "servisku-54d37.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:90911908588:android:b45d51b7bb79628a137bc9",
+        "android_client_info": {
+          "package_name": "com.example.servisku"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCv8sKthk4hYrGAUbnTA9q5tp1lT0BbnL8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
